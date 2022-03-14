@@ -2,9 +2,9 @@
 
 **Binario** is a responsive card-based & code-light Hugo theme.
 
-**[Demo (Fast update)](https://binario.netlify.com/)** | [Standart Demo](https://themes.gohugo.io/theme/binario/)
+**[Demo](https://binario.netlify.com/)**
 
-![Binario theme screenshot](https://github.com/vimux/binario/blob/master/images/tn.png)
+![Binario theme screenshot](https://raw.githubusercontent.com/vimux/binario/master/images/tn.png)
 
 **Features:**
 
@@ -64,7 +64,7 @@ git clone https://github.com/vimux/binario themes/binario
 
 Next, edit your `config.toml` configuration file and add parameter:
 
-```
+```toml
 theme = "binario"
 ```
 
@@ -78,7 +78,7 @@ git submodule add https://github.com/vimux/binario themes/binario
 
 Next, edit your `config.toml` configuration file and add parameter:
 
-```
+```toml
 theme = "binario"
 ```
 
@@ -92,7 +92,7 @@ Hugo website.
 
 Next, edit your `config.toml` configuration file and add parameter:
 
-```
+```toml
 theme = "binario"
 ```
 
