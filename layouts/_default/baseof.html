@@ -36,14 +36,6 @@
 	{{- with ((.Site.GetPage "home").OutputFormats.Get "manifest") }}
 	<link rel="manifest" href="{{ "manifest.json" | relURL }}">
 	{{- end }}
-	{{- if not .Site.IsServer }}
-		{{- if hasPrefix .Site.GoogleAnalytics "G-" }}
-		{{ template "_internal/google_analytics.html" . }}
-		{{- else }}
-		{{ template "_internal/google_analytics_async.html" . }}
-		{{- end }}
-	{{- end }}
-    {{- partial "matomo.html" . -}}
 </head>
 <body class="body kind-{{ .Kind }}">
 	{{ partial "header" . }}
